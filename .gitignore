@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+*.joblib
+*.pptx
+.ipynb_checkpoints/
